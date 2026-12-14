@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when you use this software."
+type: software
+title: "Two-Stage Inverse Lithography Optimization With PPO and CEM Using Forward Simulation Feedback"
+authors:
+  - family-names: Tao
+    given-names: Aoxue
+  - family-names: Dai
+    given-names: Feiyang
+  - family-names: Zhang
+    given-names: Sihai

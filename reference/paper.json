@@ -1,0 +1,239 @@
+{
+  "scales": {
+    "l2": 19061.3515625,
+    "epe": 2.8515625,
+    "pvband": 29203.4375
+  },
+  "layouts": [
+    {
+      "layout": 1,
+      "seed": 20261017,
+      "budget": 231,
+      "ppo": {
+        "l2": 59690,
+        "epe": 27,
+        "pvband": 64547
+      },
+      "cem": {
+        "l2": 45643,
+        "epe": 2,
+        "pvband": 59610
+      },
+      "ppo_calls": 288,
+      "selected_step": 227,
+      "new_evals": 215,
+      "proposals": 256,
+      "total_calls": 505,
+      "target_sha256": "d2205872594a4769cd076809b03490f85042cc400561762eaf6f8705c69ee342",
+      "ppo_sha256": "cecc97a7bba59a28d2f6c52937aed73cc2a53ae842a42e75fd9b14b64ddd9da3",
+      "cem_sha256": "ff72413302b390119e256faa63a634bda3fbde06fc26d0823c3cbeb369001df2"
+    },
+    {
+      "layout": 2,
+      "seed": 20261018,
+      "budget": 233,
+      "ppo": {
+        "l2": 42279,
+        "epe": 14,
+        "pvband": 58992
+      },
+      "cem": {
+        "l2": 34951,
+        "epe": 0,
+        "pvband": 53808
+      },
+      "ppo_calls": 337,
+      "selected_step": 276,
+      "new_evals": 218,
+      "proposals": 256,
+      "total_calls": 557,
+      "target_sha256": "fe760ac7ce39394e254e3a7e17c0eac4548c4633186498a3a7ee0830df1933b8",
+      "ppo_sha256": "a402a1b2d84a640d16f0ca8409f7ee3e12ca59c2c3e0cfd5f5f71ffd03b864e5",
+      "cem_sha256": "77764f3b703a77cfef7b0522018c7858cdcca9cbc69a20d469965662182bcdb6"
+    },
+    {
+      "layout": 3,
+      "seed": 20261019,
+      "budget": 232,
+      "ppo": {
+        "l2": 79743,
+        "epe": 45,
+        "pvband": 95166
+      },
+      "cem": {
+        "l2": 72597,
+        "epe": 27,
+        "pvband": 96903
+      },
+      "ppo_calls": 501,
+      "selected_step": 462,
+      "new_evals": 231,
+      "proposals": 256,
+      "total_calls": 734,
+      "target_sha256": "6dace20e54df83b7e23d15e14e8747e226661d5885c2cd98adcc339ca8980df1",
+      "ppo_sha256": "608e0429b6b9832810108bd39936d1fe607d789a21a299987219f69fafdbcc2c",
+      "cem_sha256": "84abf93cdddd3f6fa8bcd6357832308710d29e31d27ef94be807e26f95a8e874"
+    },
+    {
+      "layout": 4,
+      "seed": 20261020,
+      "budget": 210,
+      "ppo": {
+        "l2": 12677,
+        "epe": 2,
+        "pvband": 36843
+      },
+      "cem": {
+        "l2": 10254,
+        "epe": 0,
+        "pvband": 37012
+      },
+      "ppo_calls": 247,
+      "selected_step": 186,
+      "new_evals": 197,
+      "proposals": 256,
+      "total_calls": 446,
+      "target_sha256": "e466b14d2b32ee2f4fa0bb7bda46b79b8c930885caa72a565e77087939b3a3e3",
+      "ppo_sha256": "8a5adaec911e0884b0fcf631f2e5e5f819f3d9c33b29f8132c4faaccd6749a3d",
+      "cem_sha256": "604c606aa5c49f9f4576bd0dded701b8c584a68b234546ecf2d8e6f41f629a9f"
+    },
+    {
+      "layout": 5,
+      "seed": 20261021,
+      "budget": 220,
+      "ppo": {
+        "l2": 45433,
+        "epe": 8,
+        "pvband": 57038
+      },
+      "cem": {
+        "l2": 38179,
+        "epe": 0,
+        "pvband": 58225
+      },
+      "ppo_calls": 320,
+      "selected_step": 259,
+      "new_evals": 213,
+      "proposals": 256,
+      "total_calls": 535,
+      "target_sha256": "8089326b2b3f731e1597492c5ec05927991a9087853b87b8b4965cf789f981c0",
+      "ppo_sha256": "d53549208326329037d599cae185c5237e89a14d67e9bba54a1194441d90ab25",
+      "cem_sha256": "c176d8026d9f756bba23526df5a0a830f99a9e1b0e1ab0d7aa195183e037521f"
+    },
+    {
+      "layout": 6,
+      "seed": 20261022,
+      "budget": 228,
+      "ppo": {
+        "l2": 49859,
+        "epe": 11,
+        "pvband": 50733
+      },
+      "cem": {
+        "l2": 40917,
+        "epe": 0,
+        "pvband": 51785
+      },
+      "ppo_calls": 282,
+      "selected_step": 221,
+      "new_evals": 228,
+      "proposals": 256,
+      "total_calls": 512,
+      "target_sha256": "38567465d634cbae0a0ffc91d8e382ca282a7e171a619c5fdc9e04024a988331",
+      "ppo_sha256": "3fe0e11b4d2122c037f21c25318759f5f4b96aa8f5759b50b075666b3d9d0464",
+      "cem_sha256": "26e342bfedea3fae70b9b22a84b076ac8e05a470369f76cccb3ef1a2687118e6"
+    },
+    {
+      "layout": 7,
+      "seed": 20261023,
+      "budget": 217,
+      "ppo": {
+        "l2": 25041,
+        "epe": 0,
+        "pvband": 48141
+      },
+      "cem": {
+        "l2": 15240,
+        "epe": 0,
+        "pvband": 49225
+      },
+      "ppo_calls": 318,
+      "selected_step": 257,
+      "new_evals": 217,
+      "proposals": 253,
+      "total_calls": 537,
+      "target_sha256": "54f7506122445df547c21f6cf9f492ec9687ac81cbea954517ba064ff70e4992",
+      "ppo_sha256": "8df40dc22cda647903c3cb1a73741082d83768e3ce7aca8e4d8923fa8114bc4e",
+      "cem_sha256": "76b3d5f28fda4c10cb3de09f752581cdb331eaf0812a2236f45a8d2913d38360"
+    },
+    {
+      "layout": 8,
+      "seed": 20261024,
+      "budget": 201,
+      "ppo": {
+        "l2": 18586,
+        "epe": 3,
+        "pvband": 23203
+      },
+      "cem": {
+        "l2": 15595,
+        "epe": 0,
+        "pvband": 23726
+      },
+      "ppo_calls": 214,
+      "selected_step": 153,
+      "new_evals": 201,
+      "proposals": 245,
+      "total_calls": 417,
+      "target_sha256": "0648edd4467106d4059ff713242d874bb08fd292a8c930a7d2b9c1c3e14d4649",
+      "ppo_sha256": "77b840a085482aa694176f307683e44eee690f447d7b1d3e7d42858f043558f9",
+      "cem_sha256": "d0278355c42da000e5fbbb67ff29e3f376774ea65f853b93833db45189e3be09"
+    },
+    {
+      "layout": 9,
+      "seed": 20261025,
+      "budget": 224,
+      "ppo": {
+        "l2": 54830,
+        "epe": 14,
+        "pvband": 65341
+      },
+      "cem": {
+        "l2": 42837,
+        "epe": 0,
+        "pvband": 66883
+      },
+      "ppo_calls": 483,
+      "selected_step": 422,
+      "new_evals": 223,
+      "proposals": 256,
+      "total_calls": 708,
+      "target_sha256": "9de3a5013eb9ffef680c73caccff4aeee7d51400cf22efb1840e17d448f1f964",
+      "ppo_sha256": "c827d230e7e94fb8a47f0c60c2811947841149aaa25e1db58cf8fd8e12887577",
+      "cem_sha256": "76348da2bc1f06aca676df73a7a6374b0f88e5aa2c7426d244f07410261f6f48"
+    },
+    {
+      "layout": 10,
+      "seed": 20261026,
+      "budget": 211,
+      "ppo": {
+        "l2": 10408,
+        "epe": 0,
+        "pvband": 20682
+      },
+      "cem": {
+        "l2": 6879,
+        "epe": 0,
+        "pvband": 20997
+      },
+      "ppo_calls": 315,
+      "selected_step": 254,
+      "new_evals": 211,
+      "proposals": 254,
+      "total_calls": 528,
+      "target_sha256": "f4991ae036efd9b4f69de4d20e5b8f9a9bf7df1f935fc60e8adf26492b5e5582",
+      "ppo_sha256": "98ad11a0f7d1651f266366889776ee26c65832f980bbc390d353e8d8e7b70c4b",
+      "cem_sha256": "e26b1c0c408033e56aa7340d497751e090527e0845fd990bdfedf18b1ccff2c1"
+    }
+  ]
+}

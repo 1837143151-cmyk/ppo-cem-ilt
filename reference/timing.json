@@ -1,0 +1,195 @@
+{
+  "training_seconds": 77539.51,
+  "per_layout": [
+    {
+      "layout": 1,
+      "ppo_policy_steps": 287,
+      "ppo_selected_step": 227,
+      "ppo_stop_reason": "patience60",
+      "ppo_seconds": 7.558914258649263,
+      "ppo_three_condition_calls": 288,
+      "cem_seconds": 9.590712870005518,
+      "cem_three_condition_calls": 217,
+      "total_online_seconds": 17.14962712865478,
+      "total_three_condition_calls": 505,
+      "replay_matches_archived_cem_mask_history_metrics_and_counts": true,
+      "ppo_repetition_seconds": [
+        7.547891272930428,
+        7.553797896020114,
+        7.575053606997244
+      ],
+      "ppo_mask_sha256": "cecc97a7bba59a28d2f6c52937aed73cc2a53ae842a42e75fd9b14b64ddd9da3"
+    },
+    {
+      "layout": 2,
+      "ppo_policy_steps": 336,
+      "ppo_selected_step": 276,
+      "ppo_stop_reason": "patience60",
+      "ppo_seconds": 8.9269622710223,
+      "ppo_three_condition_calls": 337,
+      "cem_seconds": 9.703234052984044,
+      "cem_three_condition_calls": 220,
+      "total_online_seconds": 18.63019632400634,
+      "total_three_condition_calls": 557,
+      "replay_matches_archived_cem_mask_history_metrics_and_counts": true,
+      "ppo_repetition_seconds": [
+        8.867878285003826,
+        8.871452943072654,
+        9.04155558499042
+      ],
+      "ppo_mask_sha256": "a402a1b2d84a640d16f0ca8409f7ee3e12ca59c2c3e0cfd5f5f71ffd03b864e5"
+    },
+    {
+      "layout": 3,
+      "ppo_policy_steps": 500,
+      "ppo_selected_step": 462,
+      "ppo_stop_reason": "max500",
+      "ppo_seconds": 13.474764255612778,
+      "ppo_three_condition_calls": 501,
+      "cem_seconds": 10.140218443004414,
+      "cem_three_condition_calls": 233,
+      "total_online_seconds": 23.61498269861719,
+      "total_three_condition_calls": 734,
+      "replay_matches_archived_cem_mask_history_metrics_and_counts": true,
+      "ppo_repetition_seconds": [
+        13.459690002957359,
+        13.476586881908588,
+        13.488015881972387
+      ],
+      "ppo_mask_sha256": "608e0429b6b9832810108bd39936d1fe607d789a21a299987219f69fafdbcc2c"
+    },
+    {
+      "layout": 4,
+      "ppo_policy_steps": 246,
+      "ppo_selected_step": 186,
+      "ppo_stop_reason": "patience60",
+      "ppo_seconds": 6.646662563046751,
+      "ppo_three_condition_calls": 247,
+      "cem_seconds": 8.88285640499089,
+      "cem_three_condition_calls": 199,
+      "total_online_seconds": 15.529518968037639,
+      "total_three_condition_calls": 446,
+      "replay_matches_archived_cem_mask_history_metrics_and_counts": true,
+      "ppo_repetition_seconds": [
+        6.63616771704983,
+        6.66478619503323,
+        6.639033777057193
+      ],
+      "ppo_mask_sha256": "8a5adaec911e0884b0fcf631f2e5e5f819f3d9c33b29f8132c4faaccd6749a3d"
+    },
+    {
+      "layout": 5,
+      "ppo_policy_steps": 319,
+      "ppo_selected_step": 259,
+      "ppo_stop_reason": "patience60",
+      "ppo_seconds": 8.628681818023324,
+      "ppo_three_condition_calls": 320,
+      "cem_seconds": 9.516501827049069,
+      "cem_three_condition_calls": 215,
+      "total_online_seconds": 18.145183645072393,
+      "total_three_condition_calls": 535,
+      "replay_matches_archived_cem_mask_history_metrics_and_counts": true,
+      "ppo_repetition_seconds": [
+        8.629684694111347,
+        8.626041322015226,
+        8.630319437943399
+      ],
+      "ppo_mask_sha256": "d53549208326329037d599cae185c5237e89a14d67e9bba54a1194441d90ab25"
+    },
+    {
+      "layout": 6,
+      "ppo_policy_steps": 281,
+      "ppo_selected_step": 221,
+      "ppo_stop_reason": "patience60",
+      "ppo_seconds": 7.397571737024312,
+      "ppo_three_condition_calls": 282,
+      "cem_seconds": 10.009334326954558,
+      "cem_three_condition_calls": 230,
+      "total_online_seconds": 17.40690606397887,
+      "total_three_condition_calls": 512,
+      "replay_matches_archived_cem_mask_history_metrics_and_counts": true,
+      "ppo_repetition_seconds": [
+        7.392588983988389,
+        7.396850808057934,
+        7.403275419026613
+      ],
+      "ppo_mask_sha256": "3fe0e11b4d2122c037f21c25318759f5f4b96aa8f5759b50b075666b3d9d0464"
+    },
+    {
+      "layout": 7,
+      "ppo_policy_steps": 317,
+      "ppo_selected_step": 257,
+      "ppo_stop_reason": "patience60",
+      "ppo_seconds": 8.406739500700496,
+      "ppo_three_condition_calls": 318,
+      "cem_seconds": 9.636485207942314,
+      "cem_three_condition_calls": 219,
+      "total_online_seconds": 18.04322470864281,
+      "total_three_condition_calls": 537,
+      "replay_matches_archived_cem_mask_history_metrics_and_counts": true,
+      "ppo_repetition_seconds": [
+        8.360453783068806,
+        8.354996141977608,
+        8.504768577055074
+      ],
+      "ppo_mask_sha256": "8df40dc22cda647903c3cb1a73741082d83768e3ce7aca8e4d8923fa8114bc4e"
+    },
+    {
+      "layout": 8,
+      "ppo_policy_steps": 213,
+      "ppo_selected_step": 153,
+      "ppo_stop_reason": "patience60",
+      "ppo_seconds": 5.73184971701509,
+      "ppo_three_condition_calls": 214,
+      "cem_seconds": 8.973003869061358,
+      "cem_three_condition_calls": 203,
+      "total_online_seconds": 14.70485358607645,
+      "total_three_condition_calls": 417,
+      "replay_matches_archived_cem_mask_history_metrics_and_counts": true,
+      "ppo_repetition_seconds": [
+        5.730999195016921,
+        5.734164380002767,
+        5.730385576025583
+      ],
+      "ppo_mask_sha256": "77b840a085482aa694176f307683e44eee690f447d7b1d3e7d42858f043558f9"
+    },
+    {
+      "layout": 9,
+      "ppo_policy_steps": 482,
+      "ppo_selected_step": 422,
+      "ppo_stop_reason": "patience60",
+      "ppo_seconds": 13.013888247311115,
+      "ppo_three_condition_calls": 483,
+      "cem_seconds": 9.864788959966972,
+      "cem_three_condition_calls": 225,
+      "total_online_seconds": 22.878677207278088,
+      "total_three_condition_calls": 708,
+      "replay_matches_archived_cem_mask_history_metrics_and_counts": true,
+      "ppo_repetition_seconds": [
+        12.976107293972746,
+        13.005581218982115,
+        13.059976228978485
+      ],
+      "ppo_mask_sha256": "c827d230e7e94fb8a47f0c60c2811947841149aaa25e1db58cf8fd8e12887577"
+    },
+    {
+      "layout": 10,
+      "ppo_policy_steps": 314,
+      "ppo_selected_step": 254,
+      "ppo_stop_reason": "patience60",
+      "ppo_seconds": 8.508540368018052,
+      "ppo_three_condition_calls": 315,
+      "cem_seconds": 9.382641197997145,
+      "cem_three_condition_calls": 213,
+      "total_online_seconds": 17.8911815660152,
+      "total_three_condition_calls": 528,
+      "replay_matches_archived_cem_mask_history_metrics_and_counts": true,
+      "ppo_repetition_seconds": [
+        8.49117108003702,
+        8.514917716034688,
+        8.519532307982445
+      ],
+      "ppo_mask_sha256": "98ad11a0f7d1651f266366889776ee26c65832f980bbc390d353e8d8e7b70c4b"
+    }
+  ]
+}
